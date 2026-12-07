@@ -2,7 +2,7 @@ Surgeon Simulator: Experience Reality — Meta Quest 3 Port
 
 About the project
 
-This is an unofficial standalone port of Surgeon Simulator: Experience Reality 2.2 for Meta Quest 3, designed to bring the original PCVR experience to standalone virtual reality without requiring a gaming PC, SteamVR, Quest Link or Air Link during gameplay.
+This is an unofficial opensource standalone port of Surgeon Simulator: Experience Reality 2.2 for Meta Quest 3, designed to bring the original PCVR experience to standalone virtual reality without requiring a gaming PC, SteamVR, Quest Link or Air Link during gameplay.
 
 The project was reconstructed, adapted and optimized using the original game files as a reference. Extensive work was carried out to adapt the game's systems, graphics, physics, interactions and VR mechanics to the Android ARM64 architecture and the Meta Quest 3 hardware.
 
