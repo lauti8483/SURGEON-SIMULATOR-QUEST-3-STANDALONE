@@ -77,8 +77,8 @@ If you encounter any issues, please report them through the GitHub Issues sectio
 Supported devices
 
 - Meta Quest 3 — Tested.
-- Meta Quest 3S — Compatibility not verified.
-- Meta Quest 2 — Compatibility not verified.
+- Meta Quest 3S — Tested.
+- Meta Quest 2 — Tested.
 - Meta Quest Pro — Compatibility not verified.
 
 Disclaimer
